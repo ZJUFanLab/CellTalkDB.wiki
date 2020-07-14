@@ -1,11 +1,3 @@
-# Examples
-```
-
-
-
-```
-
-
 # Key function 1: `cell_signaling()`
 ### Description
 Computes “autocrine” or “paracrine” interactions between cell clusters.
